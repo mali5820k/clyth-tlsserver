@@ -1,0 +1,40 @@
+{
+  "compiler": "1.0.0",
+  "credits": [
+    "Muhammad H. Ali (mali5820k)"
+  ],
+  "dependencies": [
+    "tlsclient@0.3.0"
+  ],
+  "license": "MIT",
+  "name": "tlsserver",
+  "repository": "https://github.com/mali5820k/clyth-tlsserver",
+  "resources": [
+    "README.md",
+    "examples/https.clyth",
+    "linux/signer.c",
+    "build-signer.sh",
+    "build-example.sh",
+    "run-signed.sh",
+    "run-workers.sh",
+    "examples/check-offer.clyth",
+    "tests/check.py",
+    "ExternalLicenses.json",
+    "ExternalLicenses.md",
+    "UPSTREAM_PROVENANCE.md",
+    "scripts/render-licenses.py",
+    "third-party-notices/mbedtls-hkdf/1-LICENSE",
+    "third-party-notices/mbedtls-hkdf/source-header-1.txt",
+    "third-party-notices/mbedtls-sha256/1-LICENSE",
+    "third-party-notices/mbedtls-sha256/source-header-1.txt",
+    "third-party-notices/mbedtls-x509-profile/1-LICENSE",
+    "third-party-notices/mbedtls-x509-profile/source-header-1.txt",
+    "third-party-notices/monocypher-ietf-aead/1-LICENCE.md",
+    "third-party-notices/monocypher-ietf-aead/source-header-1.txt",
+    "third-party-notices/monocypher-x25519/1-LICENCE.md",
+    "third-party-notices/monocypher-x25519/source-header-1.txt",
+    "third-party-notices/monocypher-x25519/source-header-2.txt",
+    "third-party-notices/openssl/1-openssl-LICENSE"
+  ],
+  "version": "0.1.0"
+}

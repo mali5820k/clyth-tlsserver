@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/mali5820k/clyth-tlsserver",
+  "repositoryName": "clyth-tlsserver",
+  "scope": "Native TLS 1.3 server with a separate RSA-PSS signing helper.",
+  "status": "experimental"
+}
